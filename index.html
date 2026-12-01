@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Info</title>
+<style>
+:root{--sogan:#8b5a2b;--krem:#ecd5a8;--teks:#3b2412;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+background-color:var(--krem);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%238b5a2b' stroke-width='1.6' opacity='.55'%3E%3Cellipse cx='40' cy='20' rx='10' ry='20'/%3E%3Cellipse cx='40' cy='60' rx='10' ry='20'/%3E%3Cellipse cx='20' cy='40' rx='20' ry='10'/%3E%3Cellipse cx='60' cy='40' rx='20' ry='10'/%3E%3C/g%3E%3Cg fill='%238b5a2b' opacity='.6'%3E%3Ccircle cx='40' cy='40' r='3'/%3E%3Ccircle cx='0' cy='0' r='3'/%3E%3Ccircle cx='80' cy='0' r='3'/%3E%3Ccircle cx='0' cy='80' r='3'/%3E%3Ccircle cx='80' cy='80' r='3'/%3E%3C/g%3E%3C/svg%3E");
+background-size:80px 80px;
+font-family:Georgia,"Times New Roman",serif;color:var(--teks);text-align:center}
+.panel{background:rgba(252,243,224,.94);border:2px solid var(--sogan);outline:1px solid var(--sogan);outline-offset:4px;border-radius:14px;padding:30px 26px;max-width:420px;width:100%;box-shadow:0 6px 20px rgba(59,36,18,.25)}
+#pesan{font-size:22px;line-height:1.6;white-space:pre-line;margin:0}
+</style>
+</head>
+<body>
+<div class="panel"><p id="pesan"></p></div>
+<script>
+const PESAN = "Halo,kalo kamu nemu dompet ini,tolong hubungi\n082118006328\nMakasih";
+document.getElementById("pesan").textContent = PESAN;
+</script>
+</body>
+</html>
